@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cambodian Banknote AI — 10-Min Onboarding, Discussion &amp; Q&amp;A</title>
+  <style>
+    :root {
+      --background: #f8fafc;
+      --card: #ffffff;
+      --content: #f1f5f9;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-foreground: #ffffff;
+      --chart-1: #2563eb;
+      --chart-2: #7c3aed;
+      --chart-3: #0891b2;
+      --chart-4: #db2777;
+      --success: #059669;
+      --warning: #d97706;
+      --error: #dc2626;
+    }
+
+    html[data-theme="dark"] {
+      --background: #0b1120;
+      --card: #111827;
+      --content: #1e293b;
+      --foreground: #f1f5f9;
+      --muted-foreground: #94a3b8;
+      --border: #334155;
+      --primary: #3b82f6;
+      --primary-foreground: #ffffff;
+      --chart-1: #60a5fa;
+      --chart-2: #a78bfa;
+      --chart-3: #22d3ee;
+      --chart-4: #f472b6;
+      --success: #34d399;
+      --warning: #fbbf24;
+      --error: #f87171;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background-color: var(--background);
+      color: var(--foreground);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+      font-size: 14px;
+    }
+
+    .container { max-width: 1040px; margin: 0 auto; padding: 20px; }
+    .stack > * + * { margin-top: 18px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .subcard {
+      background: var(--content);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .inner-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      margin: 0;
+    }
+    h1 { font-size: 22px; font-weight: 800; margin: 4px 0 4px; letter-spacing: -0.01em; }
+    h2 { font-size: 16px; font-weight: 700; margin: 0; }
+    h3 { font-size: 14px; font-weight: 700; margin: 0; }
+    p { margin: 0; }
+    .muted { color: var(--muted-foreground); }
+    .text-xs { font-size: 12px; }
+    .text-sm { font-size: 14px; }
+
+    .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--content);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .pill-success { color: var(--success); }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 12px;
+      margin-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    .tab-btn, .btn-secondary, .filter-btn {
+      cursor: pointer;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--content);
+      color: var(--foreground);
+      transition: opacity 0.15s ease;
+    }
+    .tab-btn:hover, .btn-secondary:hover, .filter-btn:hover { opacity: 0.88; }
+    .tab-btn.active, .filter-btn.active {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .filter-btn { border-radius: 999px; padding: 6px 12px; font-size: 12px; }
+    .btn-secondary { padding: 6px 12px; font-size: 12px; }
+
+    .hidden { display: none !important; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    @media (max-width: 820px) {
+      .grid-3, .grid-4, .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .row-between {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .svg-wrap { width: 100%; overflow-x: auto; margin-top: 10px; }
+    .node-card { cursor: pointer; transition: opacity 0.16s ease; }
+    .node-card:hover { opacity: 0.9; }
+
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); font-size: 13px; }
+    th { font-size: 12px; text-transform: uppercase; color: var(--muted-foreground); font-weight: 700; }
+    tr:last-child td { border-bottom: none; }
+    .table-wrap { width: 100%; overflow-x: auto; }
+
+    ul.clean-list { margin: 8px 0 0; padding-left: 18px; }
+    ul.clean-list li + li { margin-top: 6px; }
+
+    .search-input {
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--content);
+      color: var(--foreground);
+      font-size: 13px;
+      width: 280px;
+      max-width: 100%;
+    }
+
+    details.qa-card {
+      background: var(--content);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    details.qa-card summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    details.qa-card summary::-webkit-details-marker { display: none; }
+    .qa-chevron {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--muted-foreground);
+      transition: transform 0.16s ease;
+    }
+    details.qa-card[open] .qa-chevron { transform: rotate(90deg); }
+    .qa-body {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      margin-bottom: 4px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      background: var(--card);
+      padding: 1px 5px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+    .canvas-box {
+      width: 100%;
+      background: var(--content);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px;
+    }
+    .callout-warn { border-color: var(--warning); }
+    .c-primary { color: var(--primary); }
+    .c-chart1 { color: var(--chart-1); }
+    .c-chart2 { color: var(--chart-2); }
+    .c-chart4 { color: var(--chart-4); }
+    .c-success { color: var(--success); }
+    .c-warning { color: var(--warning); }
+    .c-error { color: var(--error); }
+  </style>
+</head>
+<body>
+  <div class="container stack">
+
+    <!-- Header -->
+    <header class="card">
+      <div class="header-top">
+        <div>
+          <p class="eyebrow">ITM 360 &bull; Group 2 Quick Onboarding &amp; Defense Prep</p>
+          <h1>Cambodian Banknote AI Recognition &amp; Voice Feedback</h1>
+          <p class="text-sm muted">
+            Refresh the full project context, read the report Discussion in plain words, and practice for Dr. Kuntha Pin&rsquo;s 5-min Q&amp;A in under 10 minutes.
+          </p>
+        </div>
+        <div class="badges">
+          <span class="pill">1,849 clean images</span>
+          <span class="pill">605 test notes</span>
+          <span class="pill pill-success">Target &ge;85% Met</span>
+          <button id="theme-toggle" onclick="toggleTheme()" class="btn-secondary" title="Toggle light or dark theme">Dark Mode</button>
+        </div>
+      </div>
+
+      <nav class="tabs" role="tablist">
+        <button id="tab-mindmap" onclick="showTab('mindmap')" class="tab-btn active">1. Big Picture</button>
+        <button id="tab-pipeline" onclick="showTab('pipeline')" class="tab-btn">2. Files &amp; Pipeline</button>
+        <button id="tab-tradeoff" onclick="showTab('tradeoff')" class="tab-btn">3. Scores &amp; Trade-Offs</button>
+        <button id="tab-discussion" onclick="showTab('discussion')" class="tab-btn">4. Report Discussion</button>
+        <button id="tab-qa" onclick="showTab('qa')" class="tab-btn">5. Professor Q&amp;A Prep</button>
+      </nav>
+    </header>
+
+    <!-- TAB 1: Mind Map -->
+    <section id="view-mindmap" class="stack">
+      <div class="card">
+        <div class="row-between">
+          <h2>Click any node to refresh that part of the project</h2>
+          <span class="text-xs muted">Presentation: 15 min talk + 5 min Q&amp;A &bull; 4 members</span>
+        </div>
+
+        <div class="svg-wrap">
+          <svg viewBox="0 0 840 370" style="width:100%; height:auto; min-width:600px;" aria-label="Project Mind Map">
+            <g stroke="var(--border)" stroke-width="2" fill="none">
+              <path d="M 420 185 C 310 185, 290 78, 195 78" />
+              <path d="M 420 185 C 300 185, 280 185, 195 185" />
+              <path d="M 420 185 C 310 185, 290 292, 195 292" />
+              <path d="M 420 185 C 530 185, 550 78, 645 78" />
+              <path d="M 420 185 C 540 185, 560 185, 645 185" />
+              <path d="M 420 185 C 530 185, 550 292, 645 292" />
+            </g>
+
+            <g class="node-card" onclick="selectTopic('goal')">
+              <rect x="330" y="140" width="180" height="90" rx="16" fill="var(--primary)" />
+              <text x="420" y="176" text-anchor="middle" fill="var(--primary-foreground)" font-size="15" font-weight="700">KHR Banknote AI</text>
+              <text x="420" y="198" text-anchor="middle" fill="var(--primary-foreground)" font-size="13">10 Note Classes</text>
+              <text x="420" y="216" text-anchor="middle" fill="var(--primary-foreground)" font-size="12" opacity="0.9">100 to 100,000 Riel</text>
+            </g>
+
+            <g class="node-card" onclick="selectTopic('data')">
+              <rect x="20" y="38" width="185" height="80" rx="12" fill="var(--content)" stroke="var(--chart-1)" stroke-width="2" />
+              <text x="112" y="68" text-anchor="middle" fill="var(--foreground)" font-size="14" font-weight="700">1. Data Cleaning</text>
+              <text x="112" y="88" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">2,062 &rarr; 1,849 imgs</text>
+              <text x="112" y="105" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">21 leakage groups fixed</text>
+            </g>
+
+            <g class="node-card" onclick="selectTopic('models')">
+              <rect x="20" y="145" width="185" height="80" rx="12" fill="var(--content)" stroke="var(--chart-2)" stroke-width="2" />
+              <text x="112" y="175" text-anchor="middle" fill="var(--foreground)" font-size="14" font-weight="700">2. Three Models</text>
+              <text x="112" y="195" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">YOLO11n (Detector)</text>
+              <text x="112" y="212" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">MobileNetV2 &amp; ResNet50</text>
+            </g>
+
+            <g class="node-card" onclick="selectTopic('rules')">
+              <rect x="20" y="252" width="185" height="80" rx="12" fill="var(--content)" stroke="var(--chart-3)" stroke-width="2" />
+              <text x="112" y="282" text-anchor="middle" fill="var(--foreground)" font-size="14" font-weight="700">3. Training Rules</text>
+              <text x="112" y="302" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">No flips &bull; No hue shift</text>
+              <text x="112" y="319" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Weights 0.35 to 35.99</text>
+            </g>
+
+            <g class="node-card" onclick="selectTopic('results')">
+              <rect x="635" y="38" width="185" height="80" rx="12" fill="var(--content)" stroke="var(--success)" stroke-width="2" />
+              <text x="727" y="68" text-anchor="middle" fill="var(--foreground)" font-size="14" font-weight="700">4. Test Results</text>
+              <text x="727" y="88" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">RN 92.6% &bull; MN 90.3%</text>
+              <text x="727" y="105" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">YOLO 86.0% (full frame)</text>
+            </g>
+
+            <g class="node-card" onclick="selectTopic('gotchas')">
+              <rect x="635" y="145" width="185" height="80" rx="12" fill="var(--content)" stroke="var(--warning)" stroke-width="2" />
+              <text x="727" y="175" text-anchor="middle" fill="var(--foreground)" font-size="14" font-weight="700">5. Watch-Outs</text>
+              <text x="727" y="195" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">2,000 Riel: only 2 test</text>
+              <text x="727" y="212" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">102.5:1 imbalance</text>
+            </g>
+
+            <g class="node-card" onclick="selectTopic('next')">
+              <rect x="635" y="252" width="185" height="80" rx="12" fill="var(--content)" stroke="var(--chart-4)" stroke-width="2" />
+              <text x="727" y="282" text-anchor="middle" fill="var(--foreground)" font-size="14" font-weight="700">6. Next &amp; Scope</text>
+              <text x="727" y="302" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">Rare note photos</text>
+              <text x="727" y="319" text-anchor="middle" fill="var(--muted-foreground)" font-size="12">INT8 + Khmer/EN TTS</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="subcard" style="margin-top:14px;">
+          <div class="row-between">
+            <h3 id="detail-title" style="font-size:15px;">Core Project Story (Click any node above)</h3>
+            <span id="detail-badge" class="pill active" style="background:var(--primary);color:var(--primary-foreground);border-color:var(--primary);">30-Second Summary</span>
+          </div>
+          <p id="detail-body" class="text-sm" style="margin-top:8px;">
+            We built and evaluated three vision models (YOLO11n, MobileNetV2, and ResNet50) to identify 10 Cambodian Riel denominations (100 to 100,000 Riel) as the AI recognition core for a future voice-feedback mobile app. After cleaning a leaky Kaggle dataset down to 1,849 clean images (4,077 notes), all three models beat our &ge;85% proposal target on the 605-note held-out test set.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <p class="text-xs c-chart2" style="font-weight:700;text-transform:uppercase;">Best Accuracy</p>
+          <p style="font-size:18px;font-weight:800;margin-top:4px;">ResNet50 &mdash; 92.56%</p>
+          <p class="text-sm muted" style="margin-top:6px;">
+            Macro F1 0.8676 &bull; Top-3 99.17%. Only model to score on rare 2,000 Riel (0.667 F1). Heavy for phones (214.92 MB, 160.15 ms CPU).
+          </p>
+        </div>
+        <div class="card">
+          <p class="text-xs c-success" style="font-weight:700;text-transform:uppercase;">Fastest Classifier</p>
+          <p style="font-size:18px;font-weight:800;margin-top:4px;">MobileNetV2 &mdash; 37.83 ms</p>
+          <p class="text-sm muted" style="margin-top:6px;">
+            90.25% accuracy (4.2&times; faster than ResNet50 on CPU, 21.89 MB). Needs note boxes first; struggled mostly on 5,000 vs 1,000 Riel.
+          </p>
+        </div>
+        <div class="card">
+          <p class="text-xs c-chart1" style="font-weight:700;text-transform:uppercase;">Full-Frame Detector</p>
+          <p style="font-size:18px;font-weight:800;margin-top:4px;">YOLO11n &mdash; 5.51 MB</p>
+          <p class="text-sm muted" style="margin-top:6px;">
+            Finds + classifies notes in full scenes (85.95% per-note acc, 10.68 ms GPU, 574 TP / 31 missed). Tiny model size fits phones easily.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: Pipeline & Files -->
+    <section id="view-pipeline" class="stack hidden">
+      <div class="card stack">
+        <div class="row-between">
+          <h2>End-to-End Notebook &amp; Deliverable Map</h2>
+          <span class="text-xs muted">Seed 42 across all scripts &bull; 14/14 data checks passed</span>
+        </div>
+
+        <div class="grid-4">
+          <div class="subcard">
+            <span class="text-xs c-chart1" style="font-weight:700;">STEP 1 &bull; DATA</span>
+            <h3 style="margin-top:4px;">01_Cleaned_Dataset.ipynb</h3>
+            <p class="text-xs muted" style="margin-top:6px;">
+              2,062 raw imgs &rarr; 1,849 clean imgs (4,077 notes). Removes 183 duplicates &amp; 53 flawed files. Re-splits 1,724 groups with StratifiedGroupKFold: 69.98% train / 15.04% val / 14.98% test (0 overlap).
+            </p>
+          </div>
+          <div class="subcard">
+            <span class="text-xs c-chart2" style="font-weight:700;">STEP 2 &bull; TRAIN 3 MODELS</span>
+            <h3 style="margin-top:4px;">02 / 03 / 04 Notebooks</h3>
+            <p class="text-xs muted" style="margin-top:6px;">
+              02_YOLO11n_15_35 builds detector (0.915 val mAP50). 03_MobileNetV2 (91.23% val) &amp; 04_ResNet50 (93.93% val) train in 2 phases on cropped notes with frozen BN &amp; balanced class weights.
+            </p>
+          </div>
+          <div class="subcard">
+            <span class="text-xs c-success" style="font-weight:700;">STEP 3 &bull; FAIR TEST</span>
+            <h3 style="margin-top:4px;">05_Model_Evaluation_Comparison_v2.ipynb</h3>
+            <p class="text-xs muted" style="margin-top:6px;">
+              Evaluates all 3 saved models on the same 277 test images (605 notes), checks CPU (Xeon 2.20GHz) &amp; T4 GPU speed, confusion matrices, PR/IoU curves, and generates comparison charts.
+            </p>
+          </div>
+          <div class="subcard">
+            <span class="text-xs c-chart4" style="font-weight:700;">STEP 4 &bull; SUBMIT</span>
+            <h3 style="margin-top:4px;">reports/final-reports/</h3>
+            <p class="text-xs muted" style="margin-top:6px;">
+              Report_Cambodian_notes_ITM360001_Group2.pdf (9-page IEEE report) + 18-slide technical PPTX deck covering Intro, Objectives, Methods, Experiments, Results, Discussion, &amp; References.
+            </p>
+          </div>
+        </div>
+
+        <div class="subcard callout-warn">
+          <p class="text-sm c-warning" style="font-weight:700;">Remember This Before Q&amp;A: Two YOLO Notebooks Exist</p>
+          <p class="text-sm" style="margin-top:4px;">
+            <strong>02_YOLO11n.ipynb</strong> (single-stage, AdamW, 86 epochs) hit <strong>0.960 val mAP@0.50</strong> and <strong>93.3%</strong> per-note val accuracy, whereas <strong>02_YOLO11n_15_35.ipynb</strong> (2-phase freeze=7, Adam, stopped at ep 25) is the model saved in <code>models/yolo11n_cambodian_notes.pt</code> and evaluated on the test set (<strong>0.915</strong> val mAP50 &rarr; <strong>0.7854</strong> test mAP50). Knowing this distinction shows deep mastery if the professor asks!
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="inner-card">
+            <h3>Clean Split Sizes (Zero Group Leakage)</h3>
+            <div class="table-wrap" style="margin-top:8px;">
+              <table>
+                <thead>
+                  <tr><th>Split</th><th>Images</th><th>Notes (Boxes)</th><th>Share</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Train</strong></td><td>1,294</td><td>2,879</td><td>69.98%</td></tr>
+                  <tr><td><strong>Validation</strong></td><td>278</td><td>593</td><td>15.04%</td></tr>
+                  <tr><td><strong>Test (Held-Out)</strong></td><td>277</td><td>605</td><td>14.98%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="inner-card">
+            <h3>Why Cleaning &amp; Safe Augs Mattered</h3>
+            <ul class="clean-list text-xs muted">
+              <li><strong>Quarantined 53 files:</strong> 24 out-of-bounds boxes, 23 duplicate label conflicts, 5 invalid IDs, 1 unreadable image.</li>
+              <li><strong>Fixed skewed raw split:</strong> Raw split was 88.4% / 7.6% / 4.1% with 21 duplicate/near-duplicate leakage groups spanning splits.</li>
+              <li><strong>Format standardization:</strong> 8-bit RGB, max long side 2,048 px, AVIF/WEBP/GIF converted to lossless PNG.</li>
+              <li><strong>Class imbalance:</strong> 100 Riel had 1,152 boxes (820 train) vs 2,000 Riel only 11 total boxes (8 train / 1 val / 2 test) &rarr; <strong>102.5:1</strong> train ratio.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: Trade-offs -->
+    <section id="view-tradeoff" class="stack hidden">
+      <div class="card stack">
+        <div class="row-between">
+          <div>
+            <h2>Speed vs Accuracy vs File Size (605 Test Notes)</h2>
+            <p class="text-xs muted">Top-left = faster &amp; more accurate. Circle size shows saved model weight file size.</p>
+          </div>
+          <span class="pill">Bubble size = MB</span>
+        </div>
+
+        <div class="canvas-box">
+          <canvas id="tradeoffCanvas"></canvas>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Task Setup</th>
+                <th>Accuracy</th>
+                <th>Macro F1</th>
+                <th>CPU / GPU</th>
+                <th>File &amp; Params</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="c-chart2"><strong>ResNet50</strong></td>
+                <td>GT note crop (10-class)</td>
+                <td><strong>92.56%</strong></td>
+                <td><strong>0.8676</strong></td>
+                <td>160.15 / 11.08 ms</td>
+                <td>214.92 MB (23.61M)</td>
+              </tr>
+              <tr>
+                <td class="c-success"><strong>MobileNetV2</strong></td>
+                <td>GT note crop (10-class)</td>
+                <td><strong>90.25%</strong></td>
+                <td>0.7995</td>
+                <td class="c-success"><strong>37.83 / 6.15 ms</strong></td>
+                <td>21.89 MB (2.27M)</td>
+              </tr>
+              <tr>
+                <td class="c-chart1"><strong>YOLO11n</strong></td>
+                <td>Full-frame detect + classify</td>
+                <td>85.95%</td>
+                <td>0.7454</td>
+                <td>168.82 / 10.68 ms</td>
+                <td class="c-chart1"><strong>5.51 MB (2.61M)</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="subcard">
+          <h3>Per-Class Test F1 Highlights (Every Class Ranked by Support n)</h3>
+          <div class="table-wrap" style="margin-top:8px;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Denomination</th>
+                  <th>Test n</th>
+                  <th>YOLO AP50</th>
+                  <th>YOLO F1</th>
+                  <th>MobileNetV2 F1</th>
+                  <th>ResNet50 F1</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>100 Riel</strong></td><td>160</td><td>0.968</td><td>0.945</td><td>0.936</td><td>0.943</td></tr>
+                <tr><td><strong>1,000 Riel</strong></td><td>112</td><td>0.926</td><td>0.883</td><td>0.871</td><td>0.929</td></tr>
+                <tr><td><strong>50,000 Riel</strong></td><td>92</td><td>0.939</td><td>0.930</td><td>0.939</td><td class="c-success"><strong>0.973</strong></td></tr>
+                <tr><td><strong>500 Riel</strong></td><td>85</td><td>0.889</td><td>0.844</td><td>0.888</td><td>0.917</td></tr>
+                <tr><td><strong>10,000 Riel</strong></td><td>57</td><td>0.909</td><td>0.887</td><td>0.930</td><td>0.936</td></tr>
+                <tr><td class="c-warning"><strong>5,000 Riel</strong></td><td>39</td><td>0.744</td><td class="c-warning">0.606</td><td class="c-warning">0.740</td><td>0.800</td></tr>
+                <tr><td><strong>20,000 Riel</strong></td><td>33</td><td>0.939</td><td>0.906</td><td>0.941</td><td>0.943</td></tr>
+                <tr><td><strong>100,000 Riel</strong></td><td>17</td><td>0.955</td><td>0.786</td><td class="c-success"><strong>1.000</strong></td><td>0.944</td></tr>
+                <tr><td class="c-warning"><strong>200 Riel</strong></td><td>8</td><td>0.549</td><td>0.667</td><td>0.750</td><td>0.625</td></tr>
+                <tr><td class="c-error"><strong>2,000 Riel</strong></td><td>2</td><td class="c-error">0.036</td><td class="c-error">0.000</td><td class="c-error">0.000</td><td><strong>0.667</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="text-xs muted" style="margin-top:8px;">
+            Ultralytics <code>val(split="test", conf=0.001)</code> for YOLO11n: Precision <strong>0.8298</strong>, Recall <strong>0.7292</strong>, F1 <strong>0.7762</strong>, mAP@0.50 <strong>0.7854</strong>, mAP@0.50:0.95 <strong>0.5860</strong> (peak F1 0.72 at conf = 0.382). At conf &ge; 0.25 &amp; IoU &ge; 0.50: 630 detections &rarr; 574 TP (0.85&ndash;0.98 IoU), 56 FP, 31 missed (5.1%). Top-3 Acc: ResNet50 <strong>99.17%</strong>, MobileNetV2 <strong>98.18%</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: Discussion -->
+    <section id="view-discussion" class="stack hidden">
+      <div class="card stack">
+        <div class="row-between">
+          <div>
+            <h2>Report Section VI: Discussion (In Plain English)</h2>
+            <p class="text-xs muted">Summary from Report_Cambodian_notes_ITM360001_Group2.pdf &mdash; why results happened, trade-offs, limits, and what comes next.</p>
+          </div>
+          <span class="pill">Core Section to Present</span>
+        </div>
+
+        <div class="grid-2">
+          <div class="subcard">
+            <div class="row-between">
+              <h3>A. Why These Results Happened</h3>
+              <span class="tag">Architecture Fit</span>
+            </div>
+            <ul class="clean-list text-sm">
+              <li><strong>Proposal goal met:</strong> All 3 models beat the &ge;85% accuracy target on 605 test notes (85.95% YOLO11n, 90.25% MobileNetV2, 92.56% ResNet50).</li>
+              <li><strong>Why ResNet50 won accuracy (92.56%, Macro F1 0.8676):</strong> Its deep 175-layer residual skip connections pick up subtle engraved patterns (50,000 Riel hit 0.973 F1) and stayed accurate even on rare 2,000 Riel (0.667 F1).</li>
+              <li><strong>Why MobileNetV2 won CPU speed (37.83 ms):</strong> Lightweight depthwise-separable convolutions run 4.2&times; faster on CPU than ResNet50 (~26 crops/s) while keeping 90.25% accuracy and 98.18% Top-3 accuracy.</li>
+              <li><strong>Why YOLO11n got 85.95% on per-note checks:</strong> Unlike the CNNs that received pre-cut note crops, YOLO11n had to search full photos first (31 missed notes = 5.1% miss rate, 56 false positives, 574 true matches with tight 0.85&ndash;0.98 IoU). On common 100 Riel notes, its F1 (0.945) matched ResNet50 (0.943).</li>
+            </ul>
+          </div>
+
+          <div class="subcard">
+            <div class="row-between">
+              <h3>B. Why YOLO mAP Dropped &amp; Real Errors</h3>
+              <span class="tag c-warning">Error Analysis</span>
+            </div>
+            <ul class="clean-list text-sm">
+              <li><strong>Val (0.915) &rarr; Test (0.7854) mAP@0.50 gap:</strong> mAP averages all 10 classes equally (10% weight each). Seven common classes stayed very high (0.889&ndash;0.968 AP50), but <strong>2,000 Riel</strong> (only 1 val note = 1.000 AP50 vs 2 test notes = 0.036 AP50) plus <strong>200 Riel</strong> (n=8, 0.549 AP50) pulled the macro average down ~13 points.</li>
+              <li><strong>Warm-lighting look-alike confusion:</strong> 5,000 Riel (n=39) was frequently mistaken for 1,000 Riel (MobileNetV2 missed 8/39 as 1,000; YOLO11n missed 6/39 as 1,000) and sometimes 100 or 500 Riel under warm indoor light.</li>
+              <li><strong>Stacked-note corner leakage:</strong> When multiple bills overlapped in a pile, cropping a tight rectangle around a 100 Riel note sometimes caught the corner of a 20,000 Riel note behind it, fooling the classifier.</li>
+            </ul>
+          </div>
+
+          <div class="subcard">
+            <div class="row-between">
+              <h3>C. Method Changes: What Helped vs Hurt</h3>
+              <span class="tag">Ablation Insights</span>
+            </div>
+            <ul class="clean-list text-sm">
+              <li><strong>Dataset cleanup (critical integrity fix):</strong> Removed 183 duplicates &amp; 53 broken files, and used StratifiedGroupKFold to eliminate 21 cross-split leakage groups so test scores are honest (no leaked raw baseline was trained to avoid false inflated accuracy).</li>
+              <li><strong>Safe augmentations + class weights:</strong> Turning off mirror flips and hue shifts kept Riel numerals upright and bill colors accurate, while balanced weights (0.35 to 35.99) prevented rare bills from being ignored &mdash; though 8 training notes for 2,000 Riel is still too small for YOLO/MobileNetV2.</li>
+              <li><strong>2-phase fine-tuning worked opposite ways:</strong> Unfreezing top layers boosted <strong>MobileNetV2 +5.9 pp</strong> (85.33% &rarr; 91.23% val) and <strong>ResNet50 +4.4 pp</strong> (89.54% &rarr; 93.93% val), yet 2-phase freezing (<code>freeze=7</code>) <strong>hurt YOLO11n</strong> compared to full 1-stage training (0.915 vs 0.960 val mAP50) because freezing early layers restricted whole-scene adaptation.</li>
+            </ul>
+          </div>
+
+          <div class="subcard">
+            <div class="row-between">
+              <h3>D. Study Scope &amp; Honest Limitations</h3>
+              <span class="tag">Boundaries</span>
+            </div>
+            <div class="text-sm" style="margin-top:8px;">
+              <p><strong>Covered:</strong> Offline dataset cleaning, leakage-free splitting, training &amp; unified testing on 10 static Cambodian Riel denominations using Kaggle images.</p>
+              <p style="margin-top:6px;"><strong>Not Covered Yet:</strong> Live mobile app UI, live Khmer/English voice playback, video stream tracking, counterfeit detection, US Dollar bills, or extreme pitch-dark/torn bills.</p>
+              <ul class="clean-list text-sm muted">
+                <li><strong>Severe rare-class shortage:</strong> 102.5:1 ratio (820 train 100-Riel vs 8 train / 2 test 2,000-Riel).</li>
+                <li><strong>Ground-truth crop advantage:</strong> Classifiers saw perfect human-labeled boxes in test, which won&rsquo;t exist without a live detector in front.</li>
+                <li><strong>Unstripped checkpoint size &amp; untested baseline:</strong> ResNet50 <code>.keras</code> kept optimizer states (214.92 MB); the 0.960 val YOLO11n baseline hasn&rsquo;t run on the held-out test split yet.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="subcard">
+          <h3>E. Four Concrete Next Steps (Future Work)</h3>
+          <div class="grid-4" style="margin-top:10px;">
+            <div class="inner-card">
+              <p class="text-sm c-chart1" style="font-weight:700;">1. Fix Rare Classes</p>
+              <p class="text-xs muted" style="margin-top:4px;">Collect 200&ndash;300 real photos each for 2,000, 200, and 100,000 Riel across indoor lighting + use focal loss.</p>
+            </div>
+            <div class="inner-card">
+              <p class="text-sm c-chart2" style="font-weight:700;">2. Hybrid 2-Stage Pipeline</p>
+              <p class="text-xs muted" style="margin-top:4px;">Benchmark the 0.960 baseline YOLO11n and a combined YOLO11n locator &rarr; MobileNetV2/ResNet50 classifier on test.</p>
+            </div>
+            <div class="inner-card">
+              <p class="text-sm c-success" style="font-weight:700;">3. Shrink &amp; Speed Up</p>
+              <p class="text-xs muted" style="margin-top:4px;">Save models with <code>include_optimizer=False</code> and export INT8 / ONNX models targeting under 50 ms on phones.</p>
+            </div>
+            <div class="inner-card">
+              <p class="text-sm c-chart4" style="font-weight:700;">4. Voice Output Smoothing</p>
+              <p class="text-xs muted" style="margin-top:4px;">Connect to Khmer/English TTS using a 3-frame stability rule so shaky camera frames don&rsquo;t trigger wrong voice alerts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: Professor Q&A Prep -->
+    <section id="view-qa" class="stack hidden">
+      <div class="card stack">
+        <div class="row-between">
+          <div>
+            <h2>Professor Q&amp;A Prep (Basic &amp; Deep Technical)</h2>
+            <p class="text-xs muted">
+              14 likely questions for the 5-min Q&amp;A. Memorize the bold 1-sentence answer first; read the deeper technical bullets if Dr. Kuntha Pin asks &ldquo;why?&rdquo;
+            </p>
+          </div>
+          <div class="badges">
+            <button onclick="toggleAllQA(true)" class="btn-secondary">Expand All</button>
+            <button onclick="toggleAllQA(false)" class="btn-secondary">Collapse All</button>
+          </div>
+        </div>
+
+        <div class="row-between" style="padding-bottom:12px;border-bottom:1px solid var(--border);">
+          <div class="badges" id="qa-filters">
+            <button onclick="filterQA('all', this)" class="filter-btn active">All (14)</button>
+            <button onclick="filterQA('basic', this)" class="filter-btn">Basic (5)</button>
+            <button onclick="filterQA('deep', this)" class="filter-btn">Deep Technical (6)</button>
+            <button onclick="filterQA('limits', this)" class="filter-btn">Limits &amp; Next (3)</button>
+          </div>
+          <input id="qa-search" oninput="searchQA()" type="search" placeholder="Filter by keyword (e.g. mAP, 2000, BatchNorm)..." class="search-input" />
+        </div>
+
+        <div id="qa-list" class="stack"></div>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    const TOPICS = {
+      goal: {
+        title: "Core Project Goal (Problem & Target)",
+        badge: "Intro & Objectives",
+        body: "We built the AI vision recognition engine for Cambodian Riel currency across 10 denominations (100 to 100,000 Riel) to power future Khmer/English voice feedback for visually impaired users and daily cash handling. Our proposal targeted >= 85% accuracy, and all three models exceeded that mark (85.95% to 92.56%) on the held-out test set."
+      },
+      data: {
+        title: "Dataset Cleaning & Fixing Data Leakage",
+        badge: "01_Cleaned_Dataset.ipynb",
+        body: "Started with 2,062 Kaggle images (4,460 boxes), removed 183 extra duplicate copies and quarantined 53 flawed files (24 out-of-bounds boxes, 23 duplicate label conflicts, 5 invalid IDs, 1 unreadable file), leaving 1,849 clean images (4,077 notes). Replaced the leaky raw split (21 duplicate groups shared across splits) with StratifiedGroupKFold (seed=42): 1,294 train / 278 val / 277 test. Passed 14/14 checks."
+      },
+      models: {
+        title: "Why Compare YOLO11n vs MobileNetV2 vs ResNet50?",
+        badge: "Three Distinct Designs",
+        body: "YOLO11n (2.61M params, 5.51 MB) is a single-stage detector that finds AND names bills in raw camera frames. MobileNetV2 (2.27M params, 21.89 MB) uses lightweight depthwise convolutions for fast CPU inference (37.83 ms). ResNet50 (23.61M params, 214.92 MB) uses 175 deep residual layers for highest accuracy (92.56%). Comparing them shows exact accuracy vs speed vs size trade-offs."
+      },
+      rules: {
+        title: "Training Safeguards: No Flips, No Hue Shift, Class Weights",
+        badge: "Domain Knowledge",
+        body: "Fixed seed=42. Turned off horizontal/vertical flips (fliplr=0.0, flipud=0.0) so Khmer digits do not mirror backward, and set hue shift (hsv_h=0.0) because bill color separates denominations. Applied balanced Keras class weights (0.35 for 100 Riel up to 35.99 for 2,000 Riel) and kept BatchNorm frozen during Phase 2 fine-tuning at lr=1e-5."
+      },
+      results: {
+        title: "Test Performance Summary (277 Images / 605 Notes)",
+        badge: "05_Model_Evaluation_Comparison_v2.ipynb",
+        body: "ResNet50 led accuracy (92.56%, Macro F1 0.8676, Top-3 99.17%). MobileNetV2 gave the fastest CPU speed (37.83 ms, 4.2x faster than ResNet50) at 90.25% accuracy (Macro F1 0.7995). YOLO11n worked on full scenes without pre-cut boxes, hitting 85.95% per-note accuracy (Macro F1 0.7454, Ultralytics mAP@0.50 0.7854, 10.68 ms T4 GPU)."
+      },
+      gotchas: {
+        title: "Important Watch-Outs to Mention Clearly",
+        badge: "Limitations",
+        body: "(1) 102.5:1 train imbalance: 100 Riel had 820 train notes while 2,000 Riel had just 8 train / 1 val / 2 test notes (YOLO/MobileNetV2 scored 0.000 test F1 on 2,000 Riel; ResNet50 scored 0.667). (2) Classifiers used clean human-drawn boxes while YOLO11n solved harder full-frame detection. (3) ResNet50 stayed 214.92 MB due to unstripped Keras optimizer state."
+      },
+      next: {
+        title: "Project Scope & Future Roadmap",
+        badge: "Future Work",
+        body: "Current scope covered static 10-class recognition; excluded live video, Khmer/English TTS output, counterfeit bills, USD, and pitch-dark scenes. Next steps: gather 200-300 photos each for rare classes (2,000, 200, 100,000) with focal loss, test YOLO11n->MobileNetV2 2-stage pipeline, export INT8/ONNX under 50 ms, and add 3-frame smoothed TTS."
+      }
+    };
+
+    const QA_ITEMS = [
+      {
+        cat: "basic",
+        badge: "Basic",
+        q: "1. What problem does your project solve, and why build it for Cambodian banknotes?",
+        short: "We built an AI vision model that identifies 10 Cambodian Riel bills (100 to 100,000 Riel) so a future mobile voice app can announce cash values aloud for visually impaired users and everyday payments.",
+        deep: [
+          "Visually impaired individuals and users handling worn or multi-bill cash often struggle to separate denominations quickly by touch alone.",
+          "Our proposal targeted at least 85% recognition accuracy, and all three tested models surpassed 85% (85.95% to 92.56%) on 605 held-out test notes."
+        ]
+      },
+      {
+        cat: "basic",
+        badge: "Basic",
+        q: "2. Why did you compare YOLO11n, MobileNetV2, and ResNet50 instead of training only one model?",
+        short: "Each model answers a different deployment question: YOLO11n locates notes in a raw camera view, MobileNetV2 tests fast low-power mobile speed, and ResNet50 measures maximum classification accuracy.",
+        deep: [
+          "Testing all three on the exact same 277-image / 605-note split shows real trade-offs: ResNet50 wins accuracy (92.56%) but takes 214.92 MB and 160.15 ms on CPU.",
+          "MobileNetV2 cuts CPU latency 4.2x to 37.83 ms at 90.25% accuracy, while YOLO11n is only 5.51 MB and runs on full scenes in 10.68 ms on a T4 GPU."
+        ]
+      },
+      {
+        cat: "basic",
+        badge: "Basic",
+        q: "3. Which model performed best overall, and which one is best for a mobile phone?",
+        short: "ResNet50 performed best in pure accuracy (92.56%, Macro F1 0.8676), while YOLO11n (5.51 MB, full-frame) or MobileNetV2 (37.83 ms CPU) are much more practical for phones.",
+        deep: [
+          "ResNet50 was the only model to score non-zero F1 on rare 2,000 Riel notes (0.667) and reached 99.17% Top-3 accuracy.",
+          "In a real phone camera app without pre-cut boxes, YOLO11n is required to locate notes first—or you can pair YOLO11n detection with lightweight MobileNetV2 classification after shrinking/quantizing."
+        ]
+      },
+      {
+        cat: "basic",
+        badge: "Basic",
+        q: "4. What did your dataset cleaning step fix, and why was it important?",
+        short: "We removed duplicate and broken files and fixed data leakage where nearly identical photos appeared in both training and test sets.",
+        deep: [
+          "From 2,062 raw Kaggle images (4,460 boxes), we removed 183 extra duplicate copies and quarantined 53 flawed files (24 out-of-bounds boxes, 23 duplicate label conflicts, 5 invalid IDs, 1 unreadable file), leaving 1,849 clean images (4,077 notes).",
+          "The original split was skewed (88.4% train / 7.6% val / 4.1% test) and had 21 duplicate/near-duplicate leakage groups across splits. StratifiedGroupKFold (seed=42) rebuilt a clean 69.98% / 15.04% / 14.98% split with zero group overlap and 14/14 checks passing."
+        ]
+      },
+      {
+        cat: "basic",
+        badge: "Basic",
+        q: "5. Where is the voice feedback (TTS) module in your project right now?",
+        short: "This course project built and validated the AI recognition engine first; connecting live camera detection to Khmer/English voice playback is our next engineering step.",
+        deep: [
+          "In Section VI (Scope), we explicitly drew the boundary at offline 10-class visual recognition on Kaggle imagery.",
+          "Real-time mobile video streaming, Khmer/English Text-to-Speech with 3-frame stability smoothing, counterfeit checks, and USD notes are scoped for future deployment."
+        ]
+      },
+      {
+        cat: "deep",
+        badge: "Deep Technical",
+        q: "6. Why is comparing YOLO11n (85.95%) directly with ResNet50 (92.56%) not strictly apples-to-apples?",
+        short: "ResNet50 and MobileNetV2 classified pre-cropped bills using known ground-truth boxes, whereas YOLO11n had to both search the whole image AND classify every note.",
+        deep: [
+          "Classifiers never face background false positives or missed detections because every crop already contains one labeled bill.",
+          "YOLO11n solved both detection and classification at conf >= 0.25 and IoU >= 0.50: it output 630 detections on 605 true notes (574 true positives with 0.85-0.98 IoU, 56 false positives, and 31 missed notes or 5.1% miss rate). When YOLO11n found a note like 100 Riel, its F1 (0.945) matched ResNet50 (0.943)."
+        ]
+      },
+      {
+        cat: "deep",
+        badge: "Deep Technical",
+        q: "7. Why did YOLO11n mAP@0.50 drop from 0.915 on validation to 0.7854 on the test set?",
+        short: "mAP@0.50 gives every denomination equal 10% weight, so rare-class failure on 2,000 Riel (only 2 test notes) and 200 Riel dragged down an otherwise strong score.",
+        deep: [
+          "Seven out of ten classes on test still scored between 0.889 and 0.968 AP50 (100 Riel: 0.968, 100k: 0.955, 50k: 0.939, 20k: 0.939, 1k: 0.926, 10k: 0.909, 500: 0.889).",
+          "However, 2,000 Riel went from 1 validation note (AP50 = 1.000) to 2 test notes (AP50 = 0.036), and 200 Riel (8 test notes) dropped to 0.549 AP50—pulling the unweighted 10-class mean down by roughly 13 points."
+        ]
+      },
+      {
+        cat: "deep",
+        badge: "Deep Technical",
+        q: "8. Why did two-phase fine-tuning help MobileNetV2 and ResNet50, yet performed worse on YOLO11n?",
+        short: "Unfreezing top layers helped CNN classifiers specialize ImageNet textures for Riel notes (+5.9 pp MobileNetV2, +4.4 pp ResNet50), whereas freezing YOLO11n's early backbone hurt full-frame object detection.",
+        deep: [
+          "MobileNetV2 jumped from 85.33% (Phase 1 frozen) to 91.23% val acc after unfreezing the last 30 layers at lr=1e-5; ResNet50 jumped from 89.54% to 93.93% val acc after unfreezing conv5_block1 onward (14.97M trainable params).",
+          "In contrast, 02_YOLO11n_15_35.ipynb (Adam, freeze=7 for 15 epochs + 10 fine-tune epochs, stopped ep 25) reached 0.915 val mAP50, compared to single-stage 02_YOLO11n.ipynb (AdamW, 86 epochs, end-to-end unfrozen) which achieved 0.960 val mAP50 (0.790 mAP50-95, 93.3% val acc)."
+        ]
+      },
+      {
+        cat: "deep",
+        badge: "Deep Technical",
+        q: "9. Why keep BatchNorm frozen during Phase 2 fine-tuning, and why block flips and hue shifts?",
+        short: "Freezing BatchNorm keeps ImageNet mean/variance stable with tiny updates, while disabling flips and hue shifts preserves upright Khmer numbers and real bill colors.",
+        deep: [
+          "Currency denominations depend strongly on distinct color palettes (changing hue via hsv_h>0 turns one bill's color toward another) and readable script/numerals (fliplr/flipud creates impossible mirror-reversed text).",
+          "For ResNet50, we also kept custom ResNetCaffePreprocess (RGB->BGR + ImageNet mean subtraction) so pretrained filters received inputs in the exact distribution they were trained on."
+        ]
+      },
+      {
+        cat: "deep",
+        badge: "Deep Technical",
+        q: "10. Why does YOLO11n show Precision 0.8298 / Recall 0.7292 in Ultralytics val(), vs 85.95% Accuracy / 0.7992 Macro Prec in your comparison table?",
+        short: "Ultralytics val() sweeps down to conf=0.001 for PR curves across classes, while our unified table freezes fixed operating settings (conf >= 0.25, IoU >= 0.50) to match 605 test boxes directly.",
+        deep: [
+          "Standard YOLO detection metrics evaluate detections over confidence thresholds down to 0.001 (Precision 0.8298, Recall 0.7292, F1 0.7762, peak F1 0.72 at conf=0.382).",
+          "To compare fairly per note against MobileNetV2 and ResNet50 in 05_Model_Evaluation_Comparison_v2.ipynb, we used one fixed threshold (conf >= 0.25, agnostic NMS, IoU >= 0.50) and matched predicted boxes 1-to-1 against the 605 ground-truth notes."
+        ]
+      },
+      {
+        cat: "deep",
+        badge: "Deep Technical",
+        q: "11. Why is ResNet50 214.92 MB on disk, and why did Notebook 04 report 92.73% while Notebook 05 reported 92.56%?",
+        short: "The 214.92 MB file saves both 23.61M float32 weights AND Keras optimizer state, while the 0.17% score gap comes from just 1 borderline note out of 605 due to in-memory vs PNG-saved cropping.",
+        deep: [
+          "Notebook 04 loaded cropped PNGs exported onto disk (introducing minor crop coordinate rounding / PNG re-encoding), whereas Notebook 05 sliced crops in memory straight from full test images—flipping 1 crop out of 605 (1/605 = 0.17%).",
+          "Re-exporting Keras checkpoints with include_optimizer=False and float16/INT8 quantization avoids storing training momentum variables in deployment files."
+        ]
+      },
+      {
+        cat: "limits",
+        badge: "Limits & Next",
+        q: "12. How did you handle the 102.5:1 class imbalance, and why did 2,000 Riel still fail on two models?",
+        short: "We stratified groups so all splits received every denomination and applied balanced class weights (0.35 to 35.99), yet 8 training examples of 2,000 Riel is simply too sparse to generalize reliably.",
+        deep: [
+          "Because overall accuracy (e.g., 92.56%) is dominated by common bills (100 Riel alone is 160/605 test notes), we reported Macro F1 alongside Accuracy so rare-class gaps stay visible.",
+          "With 8 train / 1 val / 2 test notes for 2,000 Riel, class weighting cannot invent diverse angles or lighting; collecting 200-300 real photos per rare class plus focal loss is essential next."
+        ]
+      },
+      {
+        cat: "limits",
+        badge: "Limits & Next",
+        q: "13. What caused your most common real-world errors (5,000 Riel and stacked notes)?",
+        short: "5,000 Riel looked similar to 1,000 Riel under warm indoor lighting, and stacked notes leaked neighboring bill edges inside tight rectangular bounding boxes.",
+        deep: [
+          "MobileNetV2 mislabeled 8 of 39 test 5,000-Riel notes as 1,000 Riel (YOLO11n mislabeled 6 of 39 as 1,000), plus occasional confusion with 100 and 500 Riel.",
+          "In overlapping multi-note images, cropping a rectangular box around a 100 Riel bill occasionally caught part of an adjacent 20,000 Riel bill behind it—confusing single-label classifiers."
+        ]
+      },
+      {
+        cat: "limits",
+        badge: "Limits & Next",
+        q: "14. If given more time and resources to continue this project, what would you do first?",
+        short: "First collect 200-300 photos for rare bills, second benchmark single-stage 02_YOLO11n and a two-stage YOLO->MobileNetV2 pipeline, third quantize models under 50 ms, and fourth add 3-frame smoothed TTS.",
+        deep: [
+          "Testing 02_YOLO11n.ipynb (0.960 val mAP50) on the test split and exporting MobileNetV2 / YOLO11n with include_optimizer=False + INT8/ONNX quantization immediately boosts both real-scene accuracy and phone latency.",
+          "In live camera use, 3-frame majority/stability smoothing requires three consecutive frames to agree before triggering Khmer/English speech so transient blurs don't speak wrong amounts."
+        ]
+      }
+    ];
+
+    function toggleTheme() {
+      const root = document.documentElement;
+      const isDark = root.getAttribute("data-theme") === "dark";
+      const next = isDark ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      document.getElementById("theme-toggle").textContent = next === "dark" ? "Light Mode" : "Dark Mode";
+      if (!document.getElementById("view-tradeoff").classList.contains("hidden")) {
+        drawChart();
+      }
+    }
+
+    function showTab(name) {
+      ["mindmap", "pipeline", "tradeoff", "discussion", "qa"].forEach(k => {
+        document.getElementById("view-" + k).classList.toggle("hidden", k !== name);
+        document.getElementById("tab-" + k).classList.toggle("active", k === name);
+      });
+      if (name === "tradeoff") {
+        setTimeout(drawChart, 20);
+      }
+    }
+
+    function selectTopic(key) {
+      const t = TOPICS[key];
+      if (!t) return;
+      document.getElementById("detail-title").textContent = t.title;
+      document.getElementById("detail-badge").textContent = t.badge;
+      document.getElementById("detail-body").textContent = t.body;
+    }
+
+    let currentFilter = "all";
+    function renderQA() {
+      const query = (document.getElementById("qa-search").value || "").trim().toLowerCase();
+      const container = document.getElementById("qa-list");
+      const items = QA_ITEMS.filter(item => {
+        const matchCat = currentFilter === "all" || item.cat === currentFilter;
+        const haystack = (item.q + " " + item.short + " " + item.deep.join(" ")).toLowerCase();
+        const matchSearch = !query || haystack.includes(query);
+        return matchCat && matchSearch;
+      });
+
+      if (!items.length) {
+        container.innerHTML = '<div class="subcard text-sm muted">No questions match your search filter.</div>';
+        return;
+      }
+
+      container.innerHTML = items.map(item => {
+        const badgeColor = item.cat === "basic"
+          ? "var(--success)"
+          : item.cat === "deep"
+            ? "var(--chart-2)"
+            : "var(--warning)";
+        const bullets = item.deep.map(line => "<li>" + line + "</li>").join("");
+        return `
+          <details class="qa-card" open>
+            <summary>
+              <div>
+                <span class="tag" style="color:${badgeColor}">${item.badge}</span>
+                <p class="text-sm" style="font-weight:700;margin-top:2px;">${item.q}</p>
+              </div>
+              <span class="qa-chevron">&rsaquo;</span>
+            </summary>
+            <div class="qa-body text-sm">
+              <p><strong>1-Sentence Answer:</strong> ${item.short}</p>
+              <ul class="clean-list muted text-sm">${bullets}</ul>
+            </div>
+          </details>
+        `;
+      }).join("");
+    }
+
+    function filterQA(cat, btnEl) {
+      currentFilter = cat;
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+      renderQA();
+    }
+
+    function searchQA() {
+      renderQA();
+    }
+
+    function toggleAllQA(openState) {
+      document.querySelectorAll("#qa-list details.qa-card").forEach(d => {
+        d.open = openState;
+      });
+    }
+
+    function cssVar(name, fallback) {
+      const val = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+      return val || fallback;
+    }
+
+    function drawChart() {
+      const canvas = document.getElementById("tradeoffCanvas");
+      if (!canvas) return;
+      const parentW = canvas.parentElement ? canvas.parentElement.clientWidth - 16 : 740;
+      const cssW = Math.max(320, Math.min(820, parentW || 740));
+      const cssH = cssW < 520 ? 270 : 310;
+      const dpr = window.devicePixelRatio || 1;
+      canvas.style.width = cssW + "px";
+      canvas.style.height = cssH + "px";
+      canvas.width = Math.round(cssW * dpr);
+      canvas.height = Math.round(cssH * dpr);
+
+      const ctx = canvas.getContext("2d");
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, cssW, cssH);
+
+      const fg = cssVar("--foreground", "#0f172a");
+      const muted = cssVar("--muted-foreground", "#475569");
+      const border = cssVar("--border", "#cbd5e1");
+      const c1 = cssVar("--chart-1", "#2563eb");
+      const c2 = cssVar("--chart-2", "#7c3aed");
+      const ok = cssVar("--success", "#059669");
+
+      const padL = 56, padR = 28, padT = 26, padB = 44;
+      const w = cssW - padL - padR;
+      const h = cssH - padT - padB;
+
+      ctx.strokeStyle = border;
+      ctx.lineWidth = 1;
+      ctx.font = "12px sans-serif";
+
+      [82, 86, 90, 94].forEach(acc => {
+        const y = padT + h - ((acc - 82) / 12) * h;
+        ctx.beginPath();
+        ctx.moveTo(padL, y);
+        ctx.lineTo(padL + w, y);
+        ctx.stroke();
+        ctx.fillStyle = muted;
+        ctx.textAlign = "right";
+        ctx.fillText(acc + "%", padL - 8, y + 4);
+      });
+
+      [20, 60, 100, 140, 180].forEach(ms => {
+        const x = padL + (ms / 200) * w;
+        ctx.beginPath();
+        ctx.moveTo(x, padT);
+        ctx.lineTo(x, padT + h);
+        ctx.stroke();
+        ctx.fillStyle = muted;
+        ctx.textAlign = "center";
+        ctx.fillText(ms + " ms", x, padT + h + 18);
+      });
+
+      ctx.fillStyle = fg;
+      ctx.font = "600 12px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("CPU Median Inference Time per Image/Crop (ms) — Left is Faster", padL + w / 2, cssH - 6);
+
+      const y85 = padT + h - ((85 - 82) / 12) * h;
+      ctx.save();
+      ctx.setLineDash([5, 4]);
+      ctx.strokeStyle = muted;
+      ctx.beginPath();
+      ctx.moveTo(padL, y85);
+      ctx.lineTo(padL + w, y85);
+      ctx.stroke();
+      ctx.restore();
+      ctx.fillStyle = muted;
+      ctx.textAlign = "left";
+      ctx.font = "12px sans-serif";
+      ctx.fillText("Proposal Target: 85%", padL + 6, y85 - 6);
+
+      const points = [
+        { name: "MobileNetV2", sub: "90.25% | 37.8ms | 21.89MB", ms: 37.83, acc: 90.25, r: 17, color: ok, dx: 18, dy: 4, align: "left" },
+        { name: "ResNet50", sub: "92.56% | 160.2ms | 214.92MB", ms: 160.15, acc: 92.56, r: 30, color: c2, dx: -36, dy: -6, align: "right" },
+        { name: "YOLO11n (full scene)", sub: "85.95% | 168.8ms | 5.51MB", ms: 168.82, acc: 85.95, r: 10, color: c1, dx: -16, dy: -16, align: "right" }
+      ];
+
+      points.forEach(p => {
+        const x = padL + (p.ms / 200) * w;
+        const y = padT + h - ((p.acc - 82) / 12) * h;
+        ctx.beginPath();
+        ctx.arc(x, y, p.r, 0, Math.PI * 2);
+        ctx.globalAlpha = 0.25;
+        ctx.fillStyle = p.color;
+        ctx.fill();
+        ctx.globalAlpha = 1;
+        ctx.lineWidth = 2.2;
+        ctx.strokeStyle = p.color;
+        ctx.stroke();
+
+        ctx.fillStyle = fg;
+        ctx.textAlign = p.align;
+        ctx.font = "700 12px sans-serif";
+        ctx.fillText(p.name, x + p.dx, y + p.dy);
+        ctx.fillStyle = muted;
+        ctx.font = "12px sans-serif";
+        ctx.fillText(p.sub, x + p.dx, y + p.dy + 15);
+      });
+    }
+
+    renderQA();
+    window.addEventListener("resize", () => {
+      if (!document.getElementById("view-tradeoff").classList.contains("hidden")) {
+        drawChart();
+      }
+    });
+  </script>
+</body>
+</html>

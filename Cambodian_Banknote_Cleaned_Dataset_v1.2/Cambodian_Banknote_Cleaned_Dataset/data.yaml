@@ -1,0 +1,18 @@
+# Cleaned Cambodian banknote dataset (YOLO format). Generated 2026-11-26 by ITM-360 Group 2, Part 1 (dataset v1.1).
+# Source: kaggle.com/datasets/thychantha/khmer-currency-itc-ams-gen2-c
+path: /content/Cambodian_Banknote_Cleaned_Dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 10
+names:
+  0: '10000'
+  1: '1000'
+  2: '100'
+  3: '20000'
+  4: '50000'
+  5: '5000'
+  6: '500'
+  7: '200'
+  8: '100000'
+  9: '2000'

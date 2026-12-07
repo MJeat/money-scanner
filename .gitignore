@@ -1,0 +1,8 @@
+# Compressed archives
+*.zip
+
+# Dataset folder (included in repository)
+# Cambodian_Banknote_Cleaned_Dataset_v1.2/
+
+# PowerPoint presentations
+*.pptx

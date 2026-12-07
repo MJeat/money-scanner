@@ -1,0 +1,36 @@
+FINAL DATASET VALIDATION REPORT
+Generated: 2026-11-26 01:03
+Dataset: thychantha/khmer-currency-itc-ams-gen2-c
+All checks re-read the exported files from disk.
+
+[ PASS  ] All images open (Pillow + OpenCV, 8-bit RGB)
+          1,849 files, 0 failures []
+[ PASS  ] Number of exported images == number of kept images
+          1,849 exported / 1,849 kept
+[ PASS  ] All annotations readable; class ids valid; boxes normalised and inside the image
+          1,849 files / 4,077 boxes, 0 invalid []
+[ PASS  ] Every image has exactly one label file (and vice versa) in every split
+          all paired
+[ PASS  ] Every exported label matches the validated annotation of its original image
+          1,849 images compared, 0 mismatches
+[ PASS  ] No duplicate images remain in the cleaned dataset
+          0 extra copies
+[ PASS  ] No identical image appears in two splits (no leakage)
+          0 sets
+[ PASS  ] No near-duplicate pair crosses splits (no leakage)
+          0 pairs []
+[ PASS  ] Every duplicate / near-duplicate / same-source group lies in one split
+          1,724 groups
+[ PASS  ] Every class is present in train, val and test
+          all present
+[ PASS  ] data.yaml class list == original class mapping
+          10 classes
+[ PASS  ] Required folder structure exists
+          ok
+[ PASS  ] Original dataset unchanged (SHA-256 of every file)
+          4,128 files, 0 changed, 0 added
+[ PASS  ] Ultralytics check_det_dataset accepts data.yaml (format check only, no training)
+          nc=10
+
+Summary: {'PASS': 14}
+RESULT: ALL EXECUTED CHECKS PASSED

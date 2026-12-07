@@ -1,0 +1,24 @@
+metric,value
+dataset,thychantha/khmer-currency-itc-ams-gen2-c
+annotation_format,yolo
+class_name_source,data.yaml
+total_files,4128
+total_images,2062
+readable_images,2061
+annotation_files,2062
+images_with_annotation_source,2062
+number_of_classes,10
+class_names,10000; 1000; 100; 20000; 50000; 5000; 500; 200; 100000; 2000
+total_annotations_parsed_ok,4460
+images_with_multiple_boxes,1038
+max_boxes_in_one_image,18
+official_split_folders,"train=1805, val=172, test=85"
+image_formats,"JPEG=1943, AVIF=49, WEBP=37, PNG=31, GIF=1"
+color_modes,"RGB=2029, P=20, RGBA=12"
+channels,"3ch=2029, 1ch=20, 4ch=12"
+width_min/median/max,181.0/640/3764.0
+height_min/median/max,79.0/640/2571.0
+distinct_resolutions,288
+file_size_KB_min/median/max,5.5/92.2/3584.8
+total_image_MB,381.06
+images_with_exif_rotation,0

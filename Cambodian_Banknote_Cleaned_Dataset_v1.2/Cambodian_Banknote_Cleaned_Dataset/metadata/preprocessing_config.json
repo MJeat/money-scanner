@@ -1,0 +1,67 @@
+{
+  "config": {
+    "kaggle_dataset": "thychantha/khmer-currency-itc-ams-gen2-c",
+    "seed": 42,
+    "split_ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "split_policy": "resplit",
+    "split_ratio_tolerance": 0.05,
+    "split_n_folds": 20,
+    "near_dup_hamming": 6,
+    "near_dup_min_corr": 0.95,
+    "bbox_clip_tolerance": 0.02,
+    "min_box_pixels": 4,
+    "duplicate_box_iou": 0.95,
+    "conflict_box_iou": 0.9,
+    "keep_empty_labels_as_background": true,
+    "min_image_side": 64,
+    "max_aspect_ratio": 4.0,
+    "max_long_side": 2048,
+    "jpeg_quality": 95,
+    "num_workers": 8
+  },
+  "annotation_format_detected": "yolo",
+  "split_decision": "resplit",
+  "split_reason": "21 duplicate/near-duplicate/same-source groups span several official splits (leakage); official ratios deviate >5 pp from the proposal's 70/15/15; forced by config",
+  "split_method": "StratifiedGroupKFold(n_splits=20, shuffle=True, random_state=42) + multilabel group coverage refinement",
+  "train_only_channel_stats": {
+    "train_images": {
+      "mean_rgb": [
+        0.5751,
+        0.526,
+        0.4583
+      ],
+      "std_rgb": [
+        0.2718,
+        0.2816,
+        0.3086
+      ],
+      "images_sampled": 1000
+    },
+    "imagenet_reference": {
+      "mean_rgb": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std_rgb": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    }
+  },
+  "pixel_storage": "uint8 RGB [0,255]; no normalisation or model-specific resizing applied",
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "opencv": "5.0.0",
+    "pillow": "11.3.0",
+    "sklearn": "1.6.1"
+  },
+  "generated": "2026-11-26T01:03:22"
+}

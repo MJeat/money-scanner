@@ -1,0 +1,149 @@
+pixel_md5,n_copies,identical_bytes,kept,members
+022a218382ac51b8ce354b0a9743475a,2,True,train/images/itc_ams_c_train_01474.jpg,train/images/itc_ams_c_train_01474.jpg | train/images/itc_ams_c_train_01489.jpg
+0292fe4f9031e752355f87e8a8bf4964,2,True,train/images/itc_ams_c_train_01448.jpg,train/images/itc_ams_c_train_01448.jpg | train/images/itc_ams_c_train_01450.jpg
+03f5938dff1472b8c938c56b3c1ac686,2,True,(none),train/images/itc_ams_c_train_01686.jpg | train/images/itc_ams_c_train_01687.jpg
+052dd957adc5bf088cf0cd26122ec107,5,True,train/images/itc_ams_c_train_01522.jpg,train/images/itc_ams_c_train_01522.jpg | train/images/itc_ams_c_train_01547.jpg | train/images/itc_ams_c_train_01764.jpg | train/images/itc_ams_c_train_01796.jpg | valid/images/itc_ams_c_valid_00125.jpg
+0601a9e616df65c14be515cc962f3de2,2,True,train/images/itc_ams_c_train_01309.jpg,train/images/itc_ams_c_train_01309.jpg | valid/images/itc_ams_c_valid_00122.jpg
+0603c0e6ba988cb7d57ed2e1120dc168,2,True,train/images/itc_ams_c_train_01672.jpg,train/images/itc_ams_c_train_01672.jpg | valid/images/itc_ams_c_valid_00159.jpg
+08acd9195a14f4bd30fc7583e192928c,2,True,train/images/itc_ams_c_train_01234.jpg,train/images/itc_ams_c_train_01234.jpg | train/images/itc_ams_c_train_01266.jpg
+0bf8c7cd052c1dcca2cc3d808b33ad66,3,True,train/images/itc_ams_c_train_01337.jpg,train/images/itc_ams_c_train_01337.jpg | train/images/itc_ams_c_train_01541.jpg | train/images/itc_ams_c_train_01569.jpg
+0c807205c490767bf4ce7b8c6d5315d9,2,True,train/images/itc_ams_c_train_01464.jpg,train/images/itc_ams_c_train_01464.jpg | train/images/itc_ams_c_train_01465.jpg
+0ee7aea4d8f583185f7084d21177e585,2,True,train/images/itc_ams_c_train_01737.jpg,train/images/itc_ams_c_train_01737.jpg | valid/images/itc_ams_c_valid_00169.jpg
+11c3a92d86a8cda63f944ffb5b2f8d13,2,True,train/images/itc_ams_c_train_01589.jpg,train/images/itc_ams_c_train_01589.jpg | train/images/itc_ams_c_train_01603.jpg
+150e07b8018ce84aebbfd9c3efabf406,2,True,train/images/itc_ams_c_train_01229.jpg,train/images/itc_ams_c_train_01229.jpg | train/images/itc_ams_c_train_01273.jpg
+1519bb072588cd0061762fe202b95a92,2,True,train/images/itc_ams_c_train_01251.jpg,train/images/itc_ams_c_train_01251.jpg | train/images/itc_ams_c_train_01272.jpg
+1550b5627763b1b94a965349068c6b61,2,True,train/images/itc_ams_c_train_01550.jpg,train/images/itc_ams_c_train_01550.jpg | train/images/itc_ams_c_train_01608.jpg
+155577eb68739d8115ea92828093c1d1,4,True,train/images/itc_ams_c_train_01347.jpg,train/images/itc_ams_c_train_01347.jpg | train/images/itc_ams_c_train_01387.jpg | train/images/itc_ams_c_train_01513.jpg | valid/images/itc_ams_c_valid_00147.jpg
+1b19c7409dbd4c9e3cc77d11b37758ed,2,True,train/images/itc_ams_c_train_01400.jpg,train/images/itc_ams_c_train_01400.jpg | valid/images/itc_ams_c_valid_00126.jpg
+1b5f24b2a0d21ab87868ab241962f2d7,2,True,train/images/itc_ams_c_train_01341.jpg,train/images/itc_ams_c_train_01341.jpg | valid/images/itc_ams_c_valid_00121.jpg
+1b93e0a9ba836abd247d002b51747c37,2,True,train/images/itc_ams_c_train_01371.jpg,train/images/itc_ams_c_train_01371.jpg | train/images/itc_ams_c_train_01394.jpg
+1cdff13c69d8b332bbc7a044ca1208f5,2,True,train/images/itc_ams_c_train_01437.jpg,train/images/itc_ams_c_train_01437.jpg | train/images/itc_ams_c_train_01456.jpg
+20323edb0a8eccf07011c8828a01deac,2,True,train/images/itc_ams_c_train_01543.jpg,train/images/itc_ams_c_train_01543.jpg | train/images/itc_ams_c_train_01600.jpg
+213f9f9b74f0d60300e28aaf0a1964d0,2,True,train/images/itc_ams_c_train_01440.jpg,train/images/itc_ams_c_train_01440.jpg | train/images/itc_ams_c_train_01452.jpg
+2148950212b527a26f1b9d2f66d3fce4,2,True,train/images/itc_ams_c_train_01735.jpg,train/images/itc_ams_c_train_01735.jpg | train/images/itc_ams_c_train_01750.jpg
+21eb86cd6758de69a44773a12a3e711b,2,True,(none),train/images/itc_ams_c_train_01684.jpg | train/images/itc_ams_c_train_01685.jpg
+240920145afadd778b4ed2af199f0be3,2,True,train/images/itc_ams_c_train_01263.jpg,train/images/itc_ams_c_train_01263.jpg | train/images/itc_ams_c_train_01279.jpg
+248146b41c6e8b7b21ccbd3e3c158274,2,True,train/images/itc_ams_c_train_01488.jpg,train/images/itc_ams_c_train_01488.jpg | train/images/itc_ams_c_train_01514.jpg
+24c94cb613d3a354a410a1a895d566d0,2,True,train/images/itc_ams_c_train_01303.jpg,train/images/itc_ams_c_train_01303.jpg | train/images/itc_ams_c_train_01328.jpg
+2557db9c3f2850c5f434f67dd56ef0ef,2,True,train/images/itc_ams_c_train_01745.jpg,train/images/itc_ams_c_train_01745.jpg | train/images/itc_ams_c_train_01763.jpg
+26e4a18e6dbfaf5c572d759145141995,2,True,train/images/itc_ams_c_train_01183.jpg,train/images/itc_ams_c_train_01183.jpg | train/images/itc_ams_c_train_01216.jpg
+2712877810fbe4df495dec6a5cc17338,2,True,train/images/itc_ams_c_train_01733.jpg,train/images/itc_ams_c_train_01733.jpg | train/images/itc_ams_c_train_01754.jpg
+28a422e1171ea588e03cb02c718a30a2,2,True,train/images/itc_ams_c_train_01169.jpg,train/images/itc_ams_c_train_01169.jpg | train/images/itc_ams_c_train_01205.jpg
+2b916ddbfdcf00506f7de88aeb2c6ebb,2,True,train/images/itc_ams_c_train_01332.jpg,train/images/itc_ams_c_train_01332.jpg | valid/images/itc_ams_c_valid_00112.jpg
+2b923bb84f525a8993069dba406a5265,2,True,train/images/itc_ams_c_train_01204.jpg,train/images/itc_ams_c_train_01204.jpg | train/images/itc_ams_c_train_01210.jpg
+2c54a72a62ae27ea998a4b34262fe8d5,2,True,train/images/itc_ams_c_train_01230.jpg,train/images/itc_ams_c_train_01230.jpg | train/images/itc_ams_c_train_01231.jpg
+2cf11b74eeede7617006936bf53c73ac,2,True,train/images/itc_ams_c_train_01606.jpg,train/images/itc_ams_c_train_01606.jpg | test/images/itc_ams_c_test_00077.jpg
+2d3c32d03c56e629f725ba22bef83b29,2,True,train/images/itc_ams_c_train_01255.jpg,train/images/itc_ams_c_train_01255.jpg | train/images/itc_ams_c_train_01260.jpg
+2fb3dcfe5790651c9d60ea94bde56ae3,2,True,train/images/itc_ams_c_train_01428.jpg,train/images/itc_ams_c_train_01428.jpg | valid/images/itc_ams_c_valid_00136.jpg
+317402dcd6ebde8801f507b50e126697,2,True,train/images/itc_ams_c_train_01760.jpg,train/images/itc_ams_c_train_01760.jpg | train/images/itc_ams_c_train_01789.jpg
+3244baf7b36836f6f2028c717f9a0ddc,2,True,train/images/itc_ams_c_train_01469.jpg,train/images/itc_ams_c_train_01469.jpg | valid/images/itc_ams_c_valid_00141.jpg
+36a1c1ab338a4ca046540c003b32f535,2,True,train/images/itc_ams_c_train_01172.jpg,train/images/itc_ams_c_train_01172.jpg | train/images/itc_ams_c_train_01215.jpg
+3819a75de383e81b03cf9291dda21818,2,True,train/images/itc_ams_c_train_01404.jpg,train/images/itc_ams_c_train_01404.jpg | valid/images/itc_ams_c_valid_00123.jpg
+3882a09a645378dab5196910c86f162e,2,True,train/images/itc_ams_c_train_01190.jpg,train/images/itc_ams_c_train_01190.jpg | train/images/itc_ams_c_train_01211.jpg
+3a46202697cb2f4fba3f6c8eaa73d23c,2,True,train/images/itc_ams_c_train_01257.jpg,train/images/itc_ams_c_train_01257.jpg | train/images/itc_ams_c_train_01291.jpg
+3ba05d553a09c43a9612cb9bbf99e79f,2,True,train/images/itc_ams_c_train_01254.jpg,train/images/itc_ams_c_train_01254.jpg | train/images/itc_ams_c_train_01295.jpg
+3bd43acc3a5375d1265aa0c9a69738d9,2,True,train/images/itc_ams_c_train_01538.jpg,train/images/itc_ams_c_train_01538.jpg | train/images/itc_ams_c_train_01558.jpg
+3d22b030bc398dd4725f6a05e95518b8,2,True,train/images/itc_ams_c_train_01186.jpg,train/images/itc_ams_c_train_01186.jpg | train/images/itc_ams_c_train_01214.jpg
+3dc1e801bb75061a057edb8dc704c2ee,2,True,train/images/itc_ams_c_train_01410.jpg,train/images/itc_ams_c_train_01410.jpg | valid/images/itc_ams_c_valid_00129.jpg
+3ef18994d3300882a561b1e10b3e9ad1,2,True,valid/images/itc_ams_c_valid_00148.jpg,valid/images/itc_ams_c_valid_00148.jpg | test/images/itc_ams_c_test_00069.jpg
+3fc89906e68b04d0883d9c4e34932c1f,2,True,train/images/itc_ams_c_train_01274.jpg,train/images/itc_ams_c_train_01274.jpg | train/images/itc_ams_c_train_01297.jpg
+403ded524c72a3f5f21c2590b38eb6af,2,True,train/images/itc_ams_c_train_01749.jpg,train/images/itc_ams_c_train_01749.jpg | train/images/itc_ams_c_train_01771.jpg
+4095812cd7dec6c9a66be9086fe7d223,2,True,train/images/itc_ams_c_train_01756.jpg,train/images/itc_ams_c_train_01756.jpg | train/images/itc_ams_c_train_01766.jpg
+4263dc7b1f37d664935d304d07af487c,2,True,train/images/itc_ams_c_train_01262.jpg,train/images/itc_ams_c_train_01262.jpg | train/images/itc_ams_c_train_01271.jpg
+437df55d9c88f8fcee62f5b0544f801b,2,True,train/images/itc_ams_c_train_01171.jpg,train/images/itc_ams_c_train_01171.jpg | train/images/itc_ams_c_train_01198.jpg
+45cb8b9caccbce3e053b043a5198fe90,2,True,train/images/itc_ams_c_train_01232.jpg,train/images/itc_ams_c_train_01232.jpg | train/images/itc_ams_c_train_01294.jpg
+46e52b4da6116836dfe828babe8a1d75,2,True,train/images/itc_ams_c_train_01377.jpg,train/images/itc_ams_c_train_01377.jpg | train/images/itc_ams_c_train_01481.jpg
+4a3c8378ff99e6f40d9c468166e1c215,2,True,train/images/itc_ams_c_train_01311.jpg,train/images/itc_ams_c_train_01311.jpg | train/images/itc_ams_c_train_01314.jpg
+4d1f4ef7874e07f9ffe5605b54da4ca8,3,True,train/images/itc_ams_c_train_01180.jpg,train/images/itc_ams_c_train_01180.jpg | train/images/itc_ams_c_train_01206.jpg | train/images/itc_ams_c_train_01793.jpg
+4e7bf1cdce64a6f165bc9bf8814287eb,2,True,train/images/itc_ams_c_train_01501.jpg,train/images/itc_ams_c_train_01501.jpg | valid/images/itc_ams_c_valid_00146.jpg
+4f2e02ce0a905a437b5f2042fa80c61c,2,True,train/images/itc_ams_c_train_01805.jpg,train/images/itc_ams_c_train_01805.jpg | valid/images/itc_ams_c_valid_00171.jpg
+50a3a01c3929680b1110f18c56f7498e,2,True,train/images/itc_ams_c_train_01746.jpg,train/images/itc_ams_c_train_01746.jpg | train/images/itc_ams_c_train_01801.jpg
+533e6ba667550e1d8dd93292ee985ef0,2,True,train/images/itc_ams_c_train_01327.jpg,train/images/itc_ams_c_train_01327.jpg | valid/images/itc_ams_c_valid_00109.jpg
+5349a23d4139affb36ab41d45181ac53,2,True,train/images/itc_ams_c_train_01163.jpg,train/images/itc_ams_c_train_01163.jpg | train/images/itc_ams_c_train_01208.jpg
+53b753055175dec465fe95c1348d288d,2,True,train/images/itc_ams_c_train_01529.jpg,train/images/itc_ams_c_train_01529.jpg | train/images/itc_ams_c_train_01561.jpg
+5536649f5983320b539cdd346d4df83e,2,True,train/images/itc_ams_c_train_01248.jpg,train/images/itc_ams_c_train_01248.jpg | train/images/itc_ams_c_train_01268.jpg
+5822241393b678b7bac9e6ba43c23204,3,True,train/images/itc_ams_c_train_01419.jpg,train/images/itc_ams_c_train_01419.jpg | train/images/itc_ams_c_train_01430.jpg | train/images/itc_ams_c_train_01439.jpg
+598ea9b7b902700a70b980f05735ab9b,2,True,train/images/itc_ams_c_train_01546.jpg,train/images/itc_ams_c_train_01546.jpg | train/images/itc_ams_c_train_01592.jpg
+5a95f3e0ce98297dbb2092aa0fbb122e,2,True,train/images/itc_ams_c_train_01189.jpg,train/images/itc_ams_c_train_01189.jpg | train/images/itc_ams_c_train_01203.jpg
+5d5950276e323bfbfe84a6713e19e8f5,2,True,train/images/itc_ams_c_train_01493.jpg,train/images/itc_ams_c_train_01493.jpg | train/images/itc_ams_c_train_01520.jpg
+5e1068804ee3f9c6313be7caa4d63439,2,True,train/images/itc_ams_c_train_01383.jpg,train/images/itc_ams_c_train_01383.jpg | valid/images/itc_ams_c_valid_00130.jpg
+6542f43a52705bfb1366fcb33e6586c2,2,True,train/images/itc_ams_c_train_01217.jpg,train/images/itc_ams_c_train_01217.jpg | train/images/itc_ams_c_train_01223.jpg
+656d6cefedd4f6c5d4d191472274a25b,2,True,train/images/itc_ams_c_train_01485.jpg,train/images/itc_ams_c_train_01485.jpg | train/images/itc_ams_c_train_01505.jpg
+668afca41e9937ad151f52499fd06548,10,True,train/images/itc_ams_c_train_01167.jpg,train/images/itc_ams_c_train_01167.jpg | train/images/itc_ams_c_train_01252.jpg | train/images/itc_ams_c_train_01438.jpg | train/images/itc_ams_c_train_01470.jpg | train/images/itc_ams_c_train_01528.jpg | train/images/itc_ams_c_train_01580.jpg | train/images/itc_ams_c_train_01791.jpg | train/images/itc_ams_c_train_01797.jpg | valid/images/itc_ams_c_valid_00120.jpg | valid/images/itc_ams_c_valid_00131.jpg
+67e049b65e2d6fa9034a2bda89cb035e,2,True,train/images/itc_ams_c_train_01559.jpg,train/images/itc_ams_c_train_01559.jpg | train/images/itc_ams_c_train_01585.jpg
+6973cd9b38d640627e2ad07cc9cc9fbf,2,True,train/images/itc_ams_c_train_01767.jpg,train/images/itc_ams_c_train_01767.jpg | train/images/itc_ams_c_train_01803.jpg
+69bfc8dba81efdf060a9dc66f0373df5,2,True,train/images/itc_ams_c_train_01761.jpg,train/images/itc_ams_c_train_01761.jpg | train/images/itc_ams_c_train_01778.jpg
+6a8e50772dbb30631ad1aba0c6fdad8b,2,True,train/images/itc_ams_c_train_01356.jpg,train/images/itc_ams_c_train_01356.jpg | train/images/itc_ams_c_train_01374.jpg
+6bf90bfd3fcaaf40956f8be148abd5ca,2,True,train/images/itc_ams_c_train_01516.jpg,train/images/itc_ams_c_train_01516.jpg | train/images/itc_ams_c_train_01525.jpg
+6c33bfb8c4928a05a369e7c37c2809bf,2,True,train/images/itc_ams_c_train_01405.jpg,train/images/itc_ams_c_train_01405.jpg | valid/images/itc_ams_c_valid_00132.jpg
+6d9c2b230df9ba90221ae861ed62da88,2,True,train/images/itc_ams_c_train_01212.jpg,train/images/itc_ams_c_train_01212.jpg | train/images/itc_ams_c_train_01222.jpg
+71060dae014ba4381aa72df7d6ea9eae,2,True,train/images/itc_ams_c_train_01665.jpg,train/images/itc_ams_c_train_01665.jpg | valid/images/itc_ams_c_valid_00156.jpg
+722a4bb538e162af7aadea087a87839c,2,True,train/images/itc_ams_c_train_01176.jpg,train/images/itc_ams_c_train_01176.jpg | train/images/itc_ams_c_train_01213.jpg
+7574bdcc50c8409ff14aa964ab2e7c8d,2,True,train/images/itc_ams_c_train_01753.jpg,train/images/itc_ams_c_train_01753.jpg | train/images/itc_ams_c_train_01798.jpg
+7c48ddb59a1483040123c606b1932c81,3,True,train/images/itc_ams_c_train_01226.jpg,train/images/itc_ams_c_train_01226.jpg | train/images/itc_ams_c_train_01227.jpg | train/images/itc_ams_c_train_01267.jpg
+8148273a3315f4c711bd67cabbe13120,3,True,train/images/itc_ams_c_train_01270.jpeg,train/images/itc_ams_c_train_01270.jpeg | train/images/itc_ams_c_train_01276.jpeg | train/images/itc_ams_c_train_01288.jpeg
+825ef81b5291f2433e5d84f9aab9a31c,2,True,train/images/itc_ams_c_train_01339.jpg,train/images/itc_ams_c_train_01339.jpg | valid/images/itc_ams_c_valid_00110.jpg
+828fc768f274499f34d6d4dfc8106975,2,True,train/images/itc_ams_c_train_01365.jpg,train/images/itc_ams_c_train_01365.jpg | train/images/itc_ams_c_train_01375.jpg
+83c1012662ca7b544e5d2f5669bbcd62,2,True,train/images/itc_ams_c_train_01319.jpg,train/images/itc_ams_c_train_01319.jpg | train/images/itc_ams_c_train_01333.jpg
+8632e48ef2270b6ffd0eaebc15ea6dd4,2,True,train/images/itc_ams_c_train_01173.jpg,train/images/itc_ams_c_train_01173.jpg | train/images/itc_ams_c_train_01184.jpg
+88b4fc40702e1819823de9b8b6e70d6e,2,True,train/images/itc_ams_c_train_01349.jpg,train/images/itc_ams_c_train_01349.jpg | valid/images/itc_ams_c_valid_00142.jpg
+8991e3b04b5150dcf79b92e7b8a86a16,2,True,train/images/itc_ams_c_train_01233.jpg,train/images/itc_ams_c_train_01233.jpg | train/images/itc_ams_c_train_01280.jpg
+8dd60674f79b4b27ece61ef548e26d2a,6,True,train/images/itc_ams_c_train_01306.jpg,train/images/itc_ams_c_train_01306.jpg | train/images/itc_ams_c_train_01312.jpg | train/images/itc_ams_c_train_01330.jpg | train/images/itc_ams_c_train_01556.jpg | train/images/itc_ams_c_train_01557.jpg | train/images/itc_ams_c_train_01578.jpg
+8f184bbb39d8ed8a1537bd77dd6a2d57,2,True,train/images/itc_ams_c_train_01572.jpg,train/images/itc_ams_c_train_01572.jpg | train/images/itc_ams_c_train_01598.jpg
+8f81b6a2e183b282a66d7e8a59655387,2,True,train/images/itc_ams_c_train_01421.jpg,train/images/itc_ams_c_train_01421.jpg | train/images/itc_ams_c_train_01433.jpg
+96b1453c14247cd20959a9dcf6a93538,4,True,train/images/itc_ams_c_train_01406.jpg,train/images/itc_ams_c_train_01406.jpg | train/images/itc_ams_c_train_01462.jpg | train/images/itc_ams_c_train_01730.jpg | train/images/itc_ams_c_train_01751.jpg
+98173b65f4216145546d710ecdf2577d,2,True,train/images/itc_ams_c_train_01494.jpg,train/images/itc_ams_c_train_01494.jpg | train/images/itc_ams_c_train_01503.jpg
+98562f9cb96d632fce5f78ed221bf363,2,True,train/images/itc_ams_c_train_01386.jpg,train/images/itc_ams_c_train_01364.jpg | train/images/itc_ams_c_train_01386.jpg
+99706eeb6f34e03bd36dee09afcbb389,2,True,train/images/itc_ams_c_train_01537.jpg,train/images/itc_ams_c_train_01537.jpg | train/images/itc_ams_c_train_01602.jpg
+9c90c78f3ee4aa45a06ae6a8b557283a,2,True,train/images/itc_ams_c_train_01536.jpg,train/images/itc_ams_c_train_01536.jpg | train/images/itc_ams_c_train_01544.jpg
+9fddf8ebebcf51c714b222636932b980,2,True,train/images/itc_ams_c_train_01207.jpg,train/images/itc_ams_c_train_01207.jpg | train/images/itc_ams_c_train_01744.jpg
+a18db8ab5ccf98a67afe42ac0254211a,2,True,train/images/itc_ams_c_train_01521.jpg,train/images/itc_ams_c_train_01521.jpg | test/images/itc_ams_c_test_00070.jpg
+a34ea5158994e59b2547b7092a8e6eab,5,True,train/images/itc_ams_c_train_01366.jpg,train/images/itc_ams_c_train_01366.jpg | train/images/itc_ams_c_train_01416.jpg | train/images/itc_ams_c_train_01468.jpg | train/images/itc_ams_c_train_01784.jpg | test/images/itc_ams_c_test_00075.jpg
+a46f26c04b4af77e7d74c69d2a93b0bf,2,True,train/images/itc_ams_c_train_01417.jpg,train/images/itc_ams_c_train_01417.jpg | train/images/itc_ams_c_train_01434.jpg
+a62c4583df13088ef1029f9b2bc0ab2d,2,True,train/images/itc_ams_c_train_01742.jpg,train/images/itc_ams_c_train_01742.jpg | test/images/itc_ams_c_test_00085.jpg
+a862ff5d6bdfc847f526eaa7a5a8f4e9,2,True,train/images/itc_ams_c_train_01455.jpg,train/images/itc_ams_c_train_01455.jpg | valid/images/itc_ams_c_valid_00138.jpg
+aa34e84994d1c88f9264151b82be7d0a,2,True,train/images/itc_ams_c_train_01359.jpg,train/images/itc_ams_c_train_01359.jpg | valid/images/itc_ams_c_valid_00134.jpg
+aab975323e2c2070b6ac88dbd082483d,2,True,train/images/itc_ams_c_train_01304.jpg,train/images/itc_ams_c_train_01304.jpg | train/images/itc_ams_c_train_01331.jpg
+ad3ebfac1d3b69c226e4ca11fc3cc34f,2,True,train/images/itc_ams_c_train_01301.jpg,train/images/itc_ams_c_train_01301.jpg | train/images/itc_ams_c_train_01336.jpg
+b0cae2136f6275f652de9a9284531f41,2,True,train/images/itc_ams_c_train_01390.jpg,train/images/itc_ams_c_train_01390.jpg | train/images/itc_ams_c_train_01586.jpg
+b353116f5d397da753da645ba340c76d,2,True,train/images/itc_ams_c_train_01326.jpg,train/images/itc_ams_c_train_01326.jpg | train/images/itc_ams_c_train_01335.jpg
+b44d2fced481da8896c16e32cf580aca,3,True,train/images/itc_ams_c_train_01307.jpg,train/images/itc_ams_c_train_01307.jpg | train/images/itc_ams_c_train_01323.jpg | train/images/itc_ams_c_train_01591.jpg
+b53b4957a0b48aa556ee3521567c14ba,2,True,train/images/itc_ams_c_train_01487.jpg,train/images/itc_ams_c_train_01487.jpg | train/images/itc_ams_c_train_01500.jpg
+b590ce92ec6451435d418b5ce113c58f,2,True,train/images/itc_ams_c_train_01318.jpg,train/images/itc_ams_c_train_01318.jpg | train/images/itc_ams_c_train_01320.jpg
+b64ff0e6f6d30f62e728827b05f7376d,2,True,train/images/itc_ams_c_train_01363.jpg,train/images/itc_ams_c_train_01363.jpg | train/images/itc_ams_c_train_01554.jpg
+b7b6c2094fda1ab5a984b4cbda43912e,2,True,train/images/itc_ams_c_train_01302.jpg,train/images/itc_ams_c_train_01302.jpg | train/images/itc_ams_c_train_01340.jpg
+b9319d038986b31592417563e4c7bf71,2,True,train/images/itc_ams_c_train_01777.jpg,train/images/itc_ams_c_train_01777.jpg | train/images/itc_ams_c_train_01795.jpg
+bb0a6f9c8faf2ae9b5a57dcfd1e897dd,2,True,train/images/itc_ams_c_train_01162.jpg,train/images/itc_ams_c_train_01162.jpg | train/images/itc_ams_c_train_01187.jpg
+bbc0d29e34d0c603b614354f809ac217,2,True,train/images/itc_ams_c_train_01534.jpg,train/images/itc_ams_c_train_01534.jpg | train/images/itc_ams_c_train_01566.jpg
+bd9a60ced1541480381ce19922e33657,3,True,train/images/itc_ams_c_train_01370.jpg,train/images/itc_ams_c_train_01370.jpg | valid/images/itc_ams_c_valid_00127.jpg | test/images/itc_ams_c_test_00064.jpg
+c3455e0272b440f35e21f2aabb06b0d2,2,True,train/images/itc_ams_c_train_01316.jpg,train/images/itc_ams_c_train_01316.jpg | train/images/itc_ams_c_train_01322.jpg
+c57665dafc9a4b63ae835c2ba83ff13e,2,True,train/images/itc_ams_c_train_01415.jpg,train/images/itc_ams_c_train_01415.jpg | valid/images/itc_ams_c_valid_00137.jpg
+ccf9fbdb5d28d320a3336adcfe29862f,2,True,train/images/itc_ams_c_train_01170.jpg,train/images/itc_ams_c_train_01170.jpg | train/images/itc_ams_c_train_01218.jpg
+cd0ab874d3490e1fd35dee702e7189e9,2,True,train/images/itc_ams_c_train_01392.jpg,train/images/itc_ams_c_train_01392.jpg | train/images/itc_ams_c_train_01396.jpg
+d2b4c5787e3e7fcfbea5e8471a9f848e,3,True,train/images/itc_ams_c_train_01315.jpg,train/images/itc_ams_c_train_01315.jpg | train/images/itc_ams_c_train_01334.jpg | valid/images/itc_ams_c_valid_00119.jpg
+d3187f22405c8732dd8dad0ae8d4ebea,2,True,train/images/itc_ams_c_train_01409.jpg,train/images/itc_ams_c_train_01409.jpg | valid/images/itc_ams_c_valid_00128.jpg
+d86261c711bb58de6af9d8cfa4e9eca1,2,True,train/images/itc_ams_c_train_01237.jpg,train/images/itc_ams_c_train_01237.jpg | train/images/itc_ams_c_train_01275.jpg
+daa1fcda6d4b18dc63c33b26ed6b6b0f,2,True,train/images/itc_ams_c_train_01743.jpg,train/images/itc_ams_c_train_01743.jpg | train/images/itc_ams_c_train_01770.jpg
+db1a9036c6a473241540e5a6a7052194,2,True,train/images/itc_ams_c_train_01418.jpg,train/images/itc_ams_c_train_01418.jpg | train/images/itc_ams_c_train_01427.jpg
+dd8b54183da23981a4c20f49378e0767,2,True,train/images/itc_ams_c_train_01467.jpg,train/images/itc_ams_c_train_01467.jpg | train/images/itc_ams_c_train_01490.jpg
+e094f2bed69980b11356718120c3aba7,2,True,train/images/itc_ams_c_train_01780.jpg,train/images/itc_ams_c_train_01780.jpg | valid/images/itc_ams_c_valid_00167.jpg
+e1e3f455173edba66ef9d2726434c4c2,2,True,train/images/itc_ams_c_train_01804.jpg,train/images/itc_ams_c_train_01804.jpg | valid/images/itc_ams_c_valid_00168.jpg
+e1e86af61bce9fb7d0d115b78337801b,2,True,train/images/itc_ams_c_train_01509.jpg,train/images/itc_ams_c_train_01509.jpg | test/images/itc_ams_c_test_00072.jpg
+e39b6bc8d27ec8a5c85fe5d90589d4e6,2,True,train/images/itc_ams_c_train_01442.jpg,train/images/itc_ams_c_train_01442.jpg | valid/images/itc_ams_c_valid_00139.jpg
+e48cdacd6b440c73a101efd45d009635,2,True,train/images/itc_ams_c_train_01736.jpg,train/images/itc_ams_c_train_01736.jpg | train/images/itc_ams_c_train_01739.jpg
+e4ab99c6f229b2d8da33832541cc931e,2,True,train/images/itc_ams_c_train_01787.jpg,train/images/itc_ams_c_train_01787.jpg | train/images/itc_ams_c_train_01792.jpg
+e6ef1bdd3a003061eb193d49f722579a,3,True,train/images/itc_ams_c_train_01308.jpg,train/images/itc_ams_c_train_01308.jpg | train/images/itc_ams_c_train_01342.jpg | test/images/itc_ams_c_test_00058.jpg
+ebe1f55cf2769970f3ad54352de04e1d,2,True,train/images/itc_ams_c_train_01249.jpg,train/images/itc_ams_c_train_01249.jpg | train/images/itc_ams_c_train_01256.jpg
+ed80499173bf0f5ad200a2f9086f9cf8,2,True,train/images/itc_ams_c_train_01240.jpg,train/images/itc_ams_c_train_01240.jpg | train/images/itc_ams_c_train_01282.jpg
+ee6d20f01671526e0dbc4db81042acd1,2,True,train/images/itc_ams_c_train_01201.jpg,train/images/itc_ams_c_train_01201.jpg | train/images/itc_ams_c_train_01224.jpg
+ee85b7640f538732e35055fea7e8488f,2,True,train/images/itc_ams_c_train_01385.jpg,train/images/itc_ams_c_train_01385.jpg | train/images/itc_ams_c_train_01398.jpg
+eeceeded79a67739ea2ca6bd830e25b1,4,True,train/images/itc_ams_c_train_01382.jpg,train/images/itc_ams_c_train_01382.jpg | train/images/itc_ams_c_train_01402.jpg | train/images/itc_ams_c_train_01510.jpg | train/images/itc_ams_c_train_01524.jpg
+f1337ab531d43305e868e96be3ac7dee,2,True,train/images/itc_ams_c_train_01562.jpg,train/images/itc_ams_c_train_01562.jpg | train/images/itc_ams_c_train_01588.jpg
+f46cd609b6d4b2434f6fa7e52ef29f41,2,True,train/images/itc_ams_c_train_01241.jpg,train/images/itc_ams_c_train_01241.jpg | train/images/itc_ams_c_train_01245.jpg
+f6d4950cc208330029e11307e8a98941,2,True,train/images/itc_ams_c_train_01259.jpg,train/images/itc_ams_c_train_01259.jpg | train/images/itc_ams_c_train_01264.jpg
+fac7f0da0495796ec775d4963cd7f203,4,True,train/images/itc_ams_c_train_01391.jpg,train/images/itc_ams_c_train_01391.jpg | train/images/itc_ams_c_train_01512.jpg | train/images/itc_ams_c_train_01519.jpg | valid/images/itc_ams_c_valid_00124.jpg
+faf8bfa98363dd852e8395a90e007609,2,True,train/images/itc_ams_c_train_01253.jpg,train/images/itc_ams_c_train_01253.jpg | train/images/itc_ams_c_train_01281.jpg
+fbf6570c5403de48cd33c21c5ae69504,2,True,train/images/itc_ams_c_train_01373.jpg,train/images/itc_ams_c_train_01373.jpg | train/images/itc_ams_c_train_01378.jpg
+fc85945a28763faa5813f7a4eb3dc0d4,2,True,train/images/itc_ams_c_train_01461.jpg,train/images/itc_ams_c_train_01461.jpg | train/images/itc_ams_c_train_01511.jpg
+ff3b7b3ccd94582dbc96673027b50ed1,2,True,train/images/itc_ams_c_train_01571.jpg,train/images/itc_ams_c_train_01571.jpg | train/images/itc_ams_c_train_01601.jpg
+ff4abd9a4f557335c32b615a27eaa22f,2,True,train/images/itc_ams_c_train_01477.jpg,train/images/itc_ams_c_train_01477.jpg | train/images/itc_ams_c_train_01526.jpg

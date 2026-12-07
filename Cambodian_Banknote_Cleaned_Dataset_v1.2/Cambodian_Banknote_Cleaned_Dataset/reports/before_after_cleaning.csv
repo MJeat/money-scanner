@@ -1,0 +1,8 @@
+metric,before_cleaning,after_cleaning,change
+images,2062,1849,-213
+images with banknotes,2060,1848,-212
+background images (empty label),2,1,-1
+annotations (banknotes),4460,4077,-383
+corrupted / unreadable images,1,0,-1
+images without annotation,0,0,0
+exact duplicate images (extra copies),183,0,-183

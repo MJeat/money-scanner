@@ -1,0 +1,46 @@
+{
+  "source": "data.yaml",
+  "num_classes": 10,
+  "classes": [
+    {
+      "class_id": 0,
+      "class_name": "10000"
+    },
+    {
+      "class_id": 1,
+      "class_name": "1000"
+    },
+    {
+      "class_id": 2,
+      "class_name": "100"
+    },
+    {
+      "class_id": 3,
+      "class_name": "20000"
+    },
+    {
+      "class_id": 4,
+      "class_name": "50000"
+    },
+    {
+      "class_id": 5,
+      "class_name": "5000"
+    },
+    {
+      "class_id": 6,
+      "class_name": "500"
+    },
+    {
+      "class_id": 7,
+      "class_name": "200"
+    },
+    {
+      "class_id": 8,
+      "class_name": "100000"
+    },
+    {
+      "class_id": 9,
+      "class_name": "2000"
+    }
+  ]
+}

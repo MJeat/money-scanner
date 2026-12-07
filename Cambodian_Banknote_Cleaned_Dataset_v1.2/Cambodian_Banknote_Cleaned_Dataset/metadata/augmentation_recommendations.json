@@ -1,0 +1,30 @@
+{
+  "apply_to": "training split only, on the fly; never to val/test",
+  "recommended": [
+    "brightness/exposure \u00b130-40%",
+    "contrast",
+    "mild saturation",
+    "rotation \u00b110-15 deg",
+    "180 deg rotation",
+    "scale/zoom",
+    "translation",
+    "mild blur/noise"
+  ],
+  "not_recommended": [
+    "horizontal flip",
+    "vertical flip",
+    "hue shift > 0.005",
+    "rotation > 15 deg for detection boxes",
+    "aggressive random erasing / cut-out"
+  ],
+  "ultralytics_example": {
+    "hsv_h": 0.005,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "degrees": 10.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "flipud": 0.0,
+    "fliplr": 0.0
+  }
+}
